@@ -1,0 +1,63 @@
+{
+  "metrics_verified": 180,
+  "test_policies": 10000,
+  "test_claims": 667,
+  "comparisons": "Exact equality of prediction file SHA-256, training code SHA-256, metric records and parameter records against results/",
+  "seeds": [
+    {
+      "seed": 41,
+      "predictions_sha256": "a4a2b9929a7aca59513af34f9dcd49346907c002e6806064bd6b4ef0ff8cbe37",
+      "metric_rows": 36,
+      "seconds": {
+        "Logistic": 0.4711080999986734,
+        "XGBoost": 1.8681519000092521,
+        "LightGBM": 1.6195747000019765,
+        "TabPFN": 143.73084459999518
+      }
+    },
+    {
+      "seed": 42,
+      "predictions_sha256": "0c27636372c5cd44545d898cd8bff2735f1ab4039aed80526cc2cf1825851230",
+      "metric_rows": 36,
+      "seconds": {
+        "Logistic": 0.47270660000503995,
+        "XGBoost": 1.5861074999993434,
+        "LightGBM": 1.201806500001112,
+        "TabPFN": 93.44227350001165
+      }
+    },
+    {
+      "seed": 43,
+      "predictions_sha256": "616ce5c578d4b29db6c544da47b03fcb3ae24ef34b76d6dc2d068d272368b8d3",
+      "metric_rows": 36,
+      "seconds": {
+        "Logistic": 0.41109930000675377,
+        "XGBoost": 1.556077200002619,
+        "LightGBM": 1.1118339999957243,
+        "TabPFN": 192.83783079999557
+      }
+    },
+    {
+      "seed": 44,
+      "predictions_sha256": "aaae30dec1c0b1fbfe2a7b06be9723e536e955e700778c280fc8131bac9ab774",
+      "metric_rows": 36,
+      "seconds": {
+        "Logistic": 0.45806720000109635,
+        "XGBoost": 1.454845900007058,
+        "LightGBM": 1.1654395000077784,
+        "TabPFN": 182.01782949999324
+      }
+    },
+    {
+      "seed": 45,
+      "predictions_sha256": "73e2fea69a552527cfdc8dd33365d6a2328357a4b5ef5258dc7d632e9ce6e16c",
+      "metric_rows": 36,
+      "seconds": {
+        "Logistic": 0.5351148000045214,
+        "XGBoost": 1.425149100003182,
+        "LightGBM": 1.1044728999986546,
+        "TabPFN": 84.51586939999834
+      }
+    }
+  ]
+}

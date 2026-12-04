@@ -1,0 +1,26 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/*.py
+!/README.md
+!/requirements.txt
+!/论文正文.md
+!/论文写作模板.docx
+!/data/
+!/results/
+!/results_repeated_cv/
+!/results_reproduction_41_45/
+/results_reproduction_41_45/*
+!/results_reproduction_41_45/verification.json
+!/交付/
+/交付/*
+~$*
+*.lock
+*.tmp
+
+# Private inputs and deliverables
+.env
+.env.*
+!.env.example
+/交付/私人/
+**/*_[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]_*

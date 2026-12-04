@@ -1,0 +1,691 @@
+{
+  "seed": 1032,
+  "code_sha256": "b2b77be637eb62594be1ba84776b099f1f9b086fa13526a85759f01a40211343",
+  "predictions_sha256": "81c07bec3a1709e397d3584589d21d173aae6bcc97b8e22f5ca265f7d2586a59",
+  "parameters": {
+    "Logistic": {
+      "best": {
+        "C": 0.03
+      },
+      "trials": [
+        {
+          "parameters": {
+            "C": 0.03
+          },
+          "cv_brier": 0.06148012762581035
+        },
+        {
+          "parameters": {
+            "C": 0.1
+          },
+          "cv_brier": 0.06161932450641953
+        },
+        {
+          "parameters": {
+            "C": 0.3
+          },
+          "cv_brier": 0.06191591031779827
+        },
+        {
+          "parameters": {
+            "C": 1.0
+          },
+          "cv_brier": 0.06227963418894809
+        },
+        {
+          "parameters": {
+            "C": 3.0
+          },
+          "cv_brier": 0.06254163676796536
+        },
+        {
+          "parameters": {
+            "C": 10.0
+          },
+          "cv_brier": 0.06273263931910737
+        }
+      ]
+    },
+    "XGBoost": {
+      "best": {
+        "max_depth": 2,
+        "n_estimators": 100
+      },
+      "trials": [
+        {
+          "parameters": {
+            "max_depth": 2,
+            "n_estimators": 100
+          },
+          "cv_brier": 0.06150429251923292
+        },
+        {
+          "parameters": {
+            "max_depth": 2,
+            "n_estimators": 250
+          },
+          "cv_brier": 0.061960530619634996
+        },
+        {
+          "parameters": {
+            "max_depth": 3,
+            "n_estimators": 100
+          },
+          "cv_brier": 0.061977637397791545
+        },
+        {
+          "parameters": {
+            "max_depth": 3,
+            "n_estimators": 250
+          },
+          "cv_brier": 0.06342750061034165
+        },
+        {
+          "parameters": {
+            "max_depth": 5,
+            "n_estimators": 100
+          },
+          "cv_brier": 0.06325399794725935
+        },
+        {
+          "parameters": {
+            "max_depth": 5,
+            "n_estimators": 250
+          },
+          "cv_brier": 0.06543649843052295
+        }
+      ]
+    },
+    "LightGBM": {
+      "best": {
+        "n_estimators": 100,
+        "num_leaves": 7
+      },
+      "trials": [
+        {
+          "parameters": {
+            "n_estimators": 100,
+            "num_leaves": 7
+          },
+          "cv_brier": 0.06268435348606256
+        },
+        {
+          "parameters": {
+            "n_estimators": 100,
+            "num_leaves": 15
+          },
+          "cv_brier": 0.06376303737565686
+        },
+        {
+          "parameters": {
+            "n_estimators": 100,
+            "num_leaves": 31
+          },
+          "cv_brier": 0.06634535702689852
+        },
+        {
+          "parameters": {
+            "n_estimators": 250,
+            "num_leaves": 7
+          },
+          "cv_brier": 0.06416941407263116
+        },
+        {
+          "parameters": {
+            "n_estimators": 250,
+            "num_leaves": 15
+          },
+          "cv_brier": 0.06740681084124706
+        },
+        {
+          "parameters": {
+            "n_estimators": 250,
+            "num_leaves": 31
+          },
+          "cv_brier": 0.06997748917785095
+        }
+      ]
+    },
+    "TabPFN": {
+      "n_estimators": 1,
+      "fit_mode": "fit_with_cache",
+      "memory_saving_mode": true
+    }
+  },
+  "seconds": {
+    "Logistic": 0.4288435000053141,
+    "XGBoost": 1.3465343999996549,
+    "LightGBM": 1.1015553000033833,
+    "TabPFN": 147.34359469999617
+  },
+  "metrics": [
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 150,
+      "method": "raw",
+      "brier": 0.06109045704734161,
+      "log_loss": 0.23777144852694537,
+      "mean_probability": 0.06775413734376348,
+      "calibration_bias": 0.0010541373437634866,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 150,
+      "method": "logistic",
+      "brier": 0.0611220128715585,
+      "log_loss": 0.2378383796115475,
+      "mean_probability": 0.06949916134824219,
+      "calibration_bias": 0.0027991613482421934,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 0.779623896802332,
+      "slope": 1.295721564483654,
+      "gradient_inf": 2.671899090866958e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 150,
+      "method": "shrinkage",
+      "brier": 0.06107835170979267,
+      "log_loss": 0.23771275792828472,
+      "mean_probability": 0.06809177969860332,
+      "calibration_bias": 0.0013917796986033237,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 0.11663967484561574,
+      "slope": 1.0435125750145444,
+      "gradient_inf": 1.641930202911368e-10,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 375,
+      "method": "raw",
+      "brier": 0.06109045704734161,
+      "log_loss": 0.23777144852694537,
+      "mean_probability": 0.06775413734376348,
+      "calibration_bias": 0.0010541373437634866,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 375,
+      "method": "logistic",
+      "brier": 0.06237062477817959,
+      "log_loss": 0.24225786009429512,
+      "mean_probability": 0.07407547319626864,
+      "calibration_bias": 0.007375473196268648,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 2.541140559036805,
+      "slope": 1.9725028827289945,
+      "gradient_inf": 1.9124670944115074e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 375,
+      "method": "shrinkage",
+      "brier": 0.06110813548987767,
+      "log_loss": 0.23778530057022085,
+      "mean_probability": 0.06914450033997135,
+      "calibration_bias": 0.002444500339971359,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 0.7180603734911333,
+      "slope": 1.2735998294092399,
+      "gradient_inf": 2.531400644656401e-10,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 750,
+      "method": "raw",
+      "brier": 0.06109045704734161,
+      "log_loss": 0.23777144852694537,
+      "mean_probability": 0.06775413734376348,
+      "calibration_bias": 0.0010541373437634866,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 750,
+      "method": "logistic",
+      "brier": 0.06116960326764364,
+      "log_loss": 0.2380250730845355,
+      "mean_probability": 0.06800039421644223,
+      "calibration_bias": 0.0013003942164422355,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 0.9977565430764104,
+      "slope": 1.391863115598247,
+      "gradient_inf": 2.5112467660903803e-11,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "Logistic",
+      "size": 750,
+      "method": "shrinkage",
+      "brier": 0.06107710274662037,
+      "log_loss": 0.237658836853166,
+      "mean_probability": 0.06711127157535346,
+      "calibration_bias": 0.00041127157535346404,
+      "roc_auc": 0.6189990829079193,
+      "average_precision": 0.12592964752686758,
+      "intercept": 0.513050371719435,
+      "slope": 1.205593110094244,
+      "gradient_inf": 2.7386535816908975e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 150,
+      "method": "raw",
+      "brier": 0.061204694961219795,
+      "log_loss": 0.23752283140992808,
+      "mean_probability": 0.06713352551050485,
+      "calibration_bias": 0.0004335255105048508,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 150,
+      "method": "logistic",
+      "brier": 0.06122217967048313,
+      "log_loss": 0.23781112131150567,
+      "mean_probability": 0.06449364951513992,
+      "calibration_bias": -0.0022063504848600785,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": -0.5339780442332337,
+      "slope": 0.8079228169472049,
+      "gradient_inf": 4.3083264733567717e-10,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 150,
+      "method": "shrinkage",
+      "brier": 0.06119767488259955,
+      "log_loss": 0.23754573032991144,
+      "mean_probability": 0.06493779403714754,
+      "calibration_bias": -0.0017622059628524533,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": -0.12295677045998664,
+      "slope": 0.9658491830834663,
+      "gradient_inf": 1.7666461765708519e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 375,
+      "method": "raw",
+      "brier": 0.061204694961219795,
+      "log_loss": 0.23752283140992808,
+      "mean_probability": 0.06713352551050485,
+      "calibration_bias": 0.0004335255105048508,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 375,
+      "method": "logistic",
+      "brier": 0.06171296492858074,
+      "log_loss": 0.23903348607636593,
+      "mean_probability": 0.06781406128214024,
+      "calibration_bias": 0.0011140612821402412,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": 1.0003257814906055,
+      "slope": 1.3959677115138158,
+      "gradient_inf": 5.747124998123354e-12,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 375,
+      "method": "shrinkage",
+      "brier": 0.061331861295302575,
+      "log_loss": 0.23785135027315965,
+      "mean_probability": 0.06638038404775068,
+      "calibration_bias": -0.0003196159522493164,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": 0.4318238501892782,
+      "slope": 1.1764404908317505,
+      "gradient_inf": 2.6424478466458012e-08,
+      "optimizer_success": false
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 750,
+      "method": "raw",
+      "brier": 0.061204694961219795,
+      "log_loss": 0.23752283140992808,
+      "mean_probability": 0.06713352551050485,
+      "calibration_bias": 0.0004335255105048508,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 750,
+      "method": "logistic",
+      "brier": 0.061839170356058445,
+      "log_loss": 0.2395203007394584,
+      "mean_probability": 0.0671193476907726,
+      "calibration_bias": 0.00041934769077260625,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": 1.144169486895867,
+      "slope": 1.4592523597464822,
+      "gradient_inf": 1.3011275723506799e-08,
+      "optimizer_success": false
+    },
+    {
+      "seed": 1032,
+      "model": "XGBoost",
+      "size": 750,
+      "method": "shrinkage",
+      "brier": 0.06149613748675581,
+      "log_loss": 0.23840146044978033,
+      "mean_probability": 0.06610600859705784,
+      "calibration_bias": -0.0005939914029421539,
+      "roc_auc": 0.6284728095611468,
+      "average_precision": 0.11632502941873027,
+      "intercept": 0.7314281090036008,
+      "slope": 1.2986576802819243,
+      "gradient_inf": 5.7558283472758376e-08,
+      "optimizer_success": false
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 150,
+      "method": "raw",
+      "brier": 0.06189780772082456,
+      "log_loss": 0.24102207949050095,
+      "mean_probability": 0.06656955787329791,
+      "calibration_bias": -0.00013044212670208777,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 150,
+      "method": "logistic",
+      "brier": 0.06167571939265756,
+      "log_loss": 0.24082038475880518,
+      "mean_probability": 0.06440697358894763,
+      "calibration_bias": -0.0022930264110523624,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": -1.6194533412440526,
+      "slope": 0.38732989426149633,
+      "gradient_inf": 5.8045678819063085e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 150,
+      "method": "shrinkage",
+      "brier": 0.06156047175671349,
+      "log_loss": 0.23987795565663764,
+      "mean_probability": 0.06543787021435414,
+      "calibration_bias": -0.0012621297856458547,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": -0.5617251005317688,
+      "slope": 0.7852108854947447,
+      "gradient_inf": 4.3432993312997326e-10,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 375,
+      "method": "raw",
+      "brier": 0.06189780772082456,
+      "log_loss": 0.24102207949050095,
+      "mean_probability": 0.06656955787329791,
+      "calibration_bias": -0.00013044212670208777,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 375,
+      "method": "logistic",
+      "brier": 0.06180779722101183,
+      "log_loss": 0.24071676979278517,
+      "mean_probability": 0.06628177358571245,
+      "calibration_bias": -0.0004182264142875425,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": -0.10487712992970023,
+      "slope": 0.9600301228559658,
+      "gradient_inf": 1.5475253467567285e-07,
+      "optimizer_success": false
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 375,
+      "method": "shrinkage",
+      "brier": 0.06184709612134107,
+      "log_loss": 0.2408488917059274,
+      "mean_probability": 0.06643206831043433,
+      "calibration_bias": -0.0002679316895656675,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": -0.05722056317417565,
+      "slope": 0.9780421284885024,
+      "gradient_inf": 4.286463489711068e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 750,
+      "method": "raw",
+      "brier": 0.06189780772082456,
+      "log_loss": 0.24102207949050095,
+      "mean_probability": 0.06656955787329791,
+      "calibration_bias": -0.00013044212670208777,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 750,
+      "method": "logistic",
+      "brier": 0.062084745252659716,
+      "log_loss": 0.24167324511426333,
+      "mean_probability": 0.0668496805206527,
+      "calibration_bias": 0.00014968052065270077,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": 0.18213729807808737,
+      "slope": 1.071281967127628,
+      "gradient_inf": 3.3430427592850975e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "LightGBM",
+      "size": 750,
+      "method": "shrinkage",
+      "brier": 0.06202832538172008,
+      "log_loss": 0.24148385303213205,
+      "mean_probability": 0.06667570388699069,
+      "calibration_bias": -2.4296113009303344e-05,
+      "roc_auc": 0.6117470837066199,
+      "average_precision": 0.10671882569021622,
+      "intercept": 0.13138395542221545,
+      "slope": 1.0520116125108245,
+      "gradient_inf": 8.667982998034063e-12,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 150,
+      "method": "raw",
+      "brier": 0.060937269281786846,
+      "log_loss": 0.23784653151236618,
+      "mean_probability": 0.05203069952148944,
+      "calibration_bias": -0.014669300478510554,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 150,
+      "method": "logistic",
+      "brier": 0.06193199445130547,
+      "log_loss": 0.24261412994871367,
+      "mean_probability": 0.06657733964473272,
+      "calibration_bias": -0.0001226603552672706,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": -2.232766961824787,
+      "slope": 0.13506801669144908,
+      "gradient_inf": 3.522182545623309e-14,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 150,
+      "method": "shrinkage",
+      "brier": 0.06077124997946652,
+      "log_loss": 0.2362019087821818,
+      "mean_probability": 0.06952303191329257,
+      "calibration_bias": 0.00282303191329257,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": -0.480832861748834,
+      "slope": 0.7166099858051368,
+      "gradient_inf": 1.0970420127875968e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 375,
+      "method": "raw",
+      "brier": 0.060937269281786846,
+      "log_loss": 0.23784653151236618,
+      "mean_probability": 0.05203069952148944,
+      "calibration_bias": -0.014669300478510554,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 375,
+      "method": "logistic",
+      "brier": 0.060742618626563556,
+      "log_loss": 0.2359932938282269,
+      "mean_probability": 0.06800313943424376,
+      "calibration_bias": 0.0013031394342437608,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": -0.4014129142279287,
+      "slope": 0.7529101395685305,
+      "gradient_inf": 2.1949507766905185e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 375,
+      "method": "shrinkage",
+      "brier": 0.06069600329574155,
+      "log_loss": 0.23576718197825072,
+      "mean_probability": 0.06865685187127102,
+      "calibration_bias": 0.001956851871271023,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": -0.15367884025309642,
+      "slope": 0.8365772761616187,
+      "gradient_inf": 4.072255588294382e-09,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 750,
+      "method": "raw",
+      "brier": 0.060937269281786846,
+      "log_loss": 0.23784653151236618,
+      "mean_probability": 0.05203069952148944,
+      "calibration_bias": -0.014669300478510554,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 750,
+      "method": "logistic",
+      "brier": 0.06070639800744387,
+      "log_loss": 0.23570312869069818,
+      "mean_probability": 0.06795243269757031,
+      "calibration_bias": 0.0012524326975703187,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": 0.16001419633954062,
+      "slope": 0.9522506490008611,
+      "gradient_inf": 8.459006550776138e-10,
+      "optimizer_success": true
+    },
+    {
+      "seed": 1032,
+      "model": "TabPFN",
+      "size": 750,
+      "method": "shrinkage",
+      "brier": 0.06069897845756759,
+      "log_loss": 0.2356859630256574,
+      "mean_probability": 0.06776607224610401,
+      "calibration_bias": 0.0010660722461040134,
+      "roc_auc": 0.6305213674101554,
+      "average_precision": 0.1364411963278203,
+      "intercept": 0.1139064945549972,
+      "slope": 0.9368502039694407,
+      "gradient_inf": 1.3436708384828577e-08,
+      "optimizer_success": false
+    }
+  ]
+}
