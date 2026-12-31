@@ -89,3 +89,7 @@ curl.exe -fL 'https://huggingface.co/Prior-Labs/TabPFN-v2-clf/resolve/758fe2b/ta
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe build_paper.py
 ```
+
+## 公开交付
+
+从 [Releases](../../releases) 下载公开版论文和复现材料。
